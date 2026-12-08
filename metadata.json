@@ -1,0 +1,6 @@
+{
+  "name": "EditFlow AI",
+  "description": "Manage your AI editing team, projects, clients and creative production in EditFlow AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

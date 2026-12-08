@@ -1,0 +1,500 @@
+{
+  "settings": {
+    "workspaceName": "EditFlow AI",
+    "billingEmail": "owner@editflow.ai",
+    "ownerName": "Agency owner",
+    "ownerTitle": "CEO & Founder",
+    "theme": "system",
+    "currency": "USD",
+    "customExchangeRate": null,
+    "useCustomRate": false
+  },
+  "employees": [
+    {
+      "id": "director",
+      "name": "Atlas",
+      "role": "Managing Director",
+      "defaultName": "Atlas",
+      "defaultRole": "Managing Director",
+      "department": "Leadership",
+      "description": "Coordinates the team, recommends assignments and reports to the CEO.",
+      "responsibilities": [
+        "Assign tasks",
+        "Monitor projects",
+        "Prepare CEO reports"
+      ],
+      "tone": "blue"
+    },
+    {
+      "id": "client",
+      "name": "Nova",
+      "role": "Client Manager",
+      "defaultName": "Nova",
+      "defaultRole": "Client Manager",
+      "department": "Client success",
+      "description": "Prepares client communications and organizes new requirements.",
+      "responsibilities": [
+        "Client communication",
+        "Collect requirements",
+        "Track orders"
+      ],
+      "tone": "purple"
+    },
+    {
+      "id": "creative",
+      "name": "Orion",
+      "role": "Creative Director",
+      "defaultName": "Orion",
+      "defaultRole": "Creative Director",
+      "department": "Creative",
+      "description": "Turns project briefs into creative concepts and editing instructions.",
+      "responsibilities": [
+        "Creative concepts",
+        "Select styles",
+        "Editing instructions"
+      ],
+      "tone": "purple"
+    },
+    {
+      "id": "video",
+      "name": "Vega",
+      "role": "Video Editor",
+      "defaultName": "Vega",
+      "defaultRole": "Video Editor",
+      "department": "Production",
+      "description": "Plans YouTube videos, reels, shorts and promotional edits.",
+      "responsibilities": [
+        "YouTube editing plans",
+        "Reels and shorts",
+        "Promotional video plans"
+      ],
+      "tone": "blue"
+    },
+    {
+      "id": "photo",
+      "name": "Pixel",
+      "role": "Photo Editor",
+      "defaultName": "Pixel",
+      "defaultRole": "Photo Editor",
+      "department": "Production",
+      "description": "Plans photo enhancement, product retouching and background treatment.",
+      "responsibilities": [
+        "Photo enhancement",
+        "Portrait retouching",
+        "Product images"
+      ],
+      "tone": "green"
+    },
+    {
+      "id": "graphic",
+      "name": "Aria",
+      "role": "Graphic Designer",
+      "defaultName": "Aria",
+      "defaultRole": "Graphic Designer",
+      "department": "Design",
+      "description": "Prepares thumbnail, poster and social design concepts.",
+      "responsibilities": [
+        "Thumbnails",
+        "Posters and banners",
+        "Social design"
+      ],
+      "tone": "orange"
+    },
+    {
+      "id": "audio",
+      "name": "Echo",
+      "role": "Audio Editor",
+      "defaultName": "Echo",
+      "defaultRole": "Audio Editor",
+      "department": "Production",
+      "description": "Prepares audio cleanup instructions and subtitle workflows.",
+      "responsibilities": [
+        "Audio cleaning plans",
+        "Subtitle preparation",
+        "Noise reduction guidance"
+      ],
+      "tone": "pink"
+    },
+    {
+      "id": "quality",
+      "name": "Sage",
+      "role": "Quality Manager",
+      "defaultName": "Sage",
+      "defaultRole": "Quality Manager",
+      "department": "Quality assurance",
+      "description": "Reviews supplied briefs and text for omissions and quality risks.",
+      "responsibilities": [
+        "Review outputs",
+        "Identify mistakes",
+        "Recommend approval"
+      ],
+      "tone": "green"
+    },
+    {
+      "id": "delivery",
+      "name": "Relay",
+      "role": "Delivery Manager",
+      "defaultName": "Relay",
+      "defaultRole": "Delivery Manager",
+      "department": "Operations",
+      "description": "Organizes delivery notes, deadlines and revision requests.",
+      "responsibilities": [
+        "Track deadlines",
+        "Organize delivery",
+        "Manage revisions"
+      ],
+      "tone": "orange"
+    },
+    {
+      "id": "finance",
+      "name": "Ledger",
+      "role": "Finance Manager",
+      "defaultName": "Ledger",
+      "defaultRole": "Finance Manager",
+      "department": "Finance",
+      "description": "Summarizes recorded income, expenses and invoice details.",
+      "responsibilities": [
+        "Track income",
+        "Review expenses",
+        "Financial reports"
+      ],
+      "tone": "blue"
+    }
+  ],
+  "records": [
+    {
+      "id": "a1860c23-88e3-40fd-9cab-ae2664bab360",
+      "kind": "activity",
+      "payload": {
+        "name": "Product collection moved to quality review",
+        "employee": "quality",
+        "date": "2026-12-06T14:50:00Z"
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "534fc574-c841-4b50-b73d-71fb3403a8ec",
+      "kind": "activity",
+      "payload": {
+        "name": "Social campaign reels marked complete",
+        "employee": "delivery",
+        "date": "2026-12-06T14:20:00Z"
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "db08a792-dcfa-4cf6-9bca-56e32a139dc7",
+      "kind": "activity",
+      "payload": {
+        "name": "New order received from Layers",
+        "employee": "client",
+        "date": "2026-12-06T13:30:00Z"
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "kind": "client",
+      "payload": {
+        "name": "Olivia Rhye",
+        "company": "Acme Studio",
+        "email": "olivia@example.com",
+        "phone": "",
+        "notes": "Monthly content partner"
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "kind": "client",
+      "payload": {
+        "name": "Phoenix Baker",
+        "company": "Layers",
+        "email": "phoenix@example.com",
+        "phone": "",
+        "notes": "Product launch campaign"
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "kind": "client",
+      "payload": {
+        "name": "Lana Steiner",
+        "company": "Sisyphus",
+        "email": "lana@example.com",
+        "phone": "",
+        "notes": "Social content"
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "kind": "client",
+      "payload": {
+        "name": "Demi Wilkinson",
+        "company": "Catalog",
+        "email": "demi@example.com",
+        "phone": "",
+        "notes": "Ecommerce photography"
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "kind": "client",
+      "payload": {
+        "name": "Drew Cano",
+        "company": "Circooles",
+        "email": "drew@example.com",
+        "phone": "",
+        "notes": "Weekly podcast"
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000011",
+      "kind": "project",
+      "payload": {
+        "name": "Brand launch film",
+        "client": "Acme Studio",
+        "clientId": "00000000-0000-4000-8000-000000000001",
+        "notes": "A cinematic 60-second brand introduction.",
+        "category": "Video editing",
+        "status": "In Progress",
+        "deadline": "2026-12-10",
+        "startDate": "2026-12-01",
+        "employees": [
+          "video",
+          "creative"
+        ],
+        "progress": 72
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000012",
+      "kind": "project",
+      "payload": {
+        "name": "Summer product collection",
+        "client": "Catalog",
+        "clientId": "00000000-0000-4000-8000-000000000004",
+        "notes": "Retouch product photography.",
+        "category": "Photo editing",
+        "status": "Quality Check",
+        "deadline": "2026-12-08",
+        "startDate": "2026-12-02",
+        "employees": [
+          "photo",
+          "quality"
+        ],
+        "progress": 90
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000013",
+      "kind": "project",
+      "payload": {
+        "name": "YouTube thumbnail series",
+        "client": "Sisyphus",
+        "clientId": "00000000-0000-4000-8000-000000000003",
+        "notes": "Six high-contrast editorial thumbnails.",
+        "category": "Graphic design",
+        "status": "In Progress",
+        "deadline": "2026-12-12",
+        "startDate": "2026-12-03",
+        "employees": [
+          "graphic"
+        ],
+        "progress": 48
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000014",
+      "kind": "project",
+      "payload": {
+        "name": "The creative process · EP 12",
+        "client": "Circooles",
+        "clientId": "00000000-0000-4000-8000-000000000005",
+        "notes": "Clean dialogue and prepare chapter notes.",
+        "category": "Audio editing",
+        "status": "Assigned",
+        "deadline": "2026-12-14",
+        "startDate": "2026-12-04",
+        "employees": [
+          "audio"
+        ],
+        "progress": 25
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000015",
+      "kind": "project",
+      "payload": {
+        "name": "Social campaign reels",
+        "client": "Layers",
+        "clientId": "00000000-0000-4000-8000-000000000002",
+        "notes": "Three vertical campaign edits.",
+        "category": "Video editing",
+        "status": "Completed",
+        "deadline": "2026-12-05",
+        "startDate": "2026-11-28",
+        "employees": [
+          "video",
+          "delivery"
+        ],
+        "progress": 100
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000016",
+      "kind": "project",
+      "payload": {
+        "name": "Investor presentation",
+        "client": "Layers",
+        "clientId": "00000000-0000-4000-8000-000000000002",
+        "notes": "Proofread the investor presentation.",
+        "category": "Document editing",
+        "status": "New Order",
+        "deadline": "2026-12-18",
+        "startDate": "2026-12-06",
+        "employees": [],
+        "progress": 0
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000017",
+      "kind": "project",
+      "payload": {
+        "name": "Holiday brand identity",
+        "client": "Acme Studio",
+        "clientId": "00000000-0000-4000-8000-000000000001",
+        "notes": "Seasonal campaign toolkit.",
+        "category": "Graphic design",
+        "status": "Completed",
+        "deadline": "2026-11-30",
+        "startDate": "2026-11-20",
+        "employees": [
+          "graphic"
+        ],
+        "progress": 100
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000018",
+      "kind": "project",
+      "payload": {
+        "name": "Website portrait retouch",
+        "client": "Sisyphus",
+        "clientId": "00000000-0000-4000-8000-000000000003",
+        "notes": "Natural portrait enhancement.",
+        "category": "Photo editing",
+        "status": "Approved",
+        "deadline": "2026-12-07",
+        "startDate": "2026-12-02",
+        "employees": [
+          "photo"
+        ],
+        "progress": 100
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "e58ce19e-914e-47b8-b530-1d9342a59710",
+      "kind": "transaction",
+      "payload": {
+        "name": "Brand campaign deposit",
+        "client": "Acme Studio",
+        "status": "Paid",
+        "amount": 2400,
+        "type": "Income",
+        "date": "2026-12-02"
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "14046217-306e-49dd-873f-9f742513ce8a",
+      "kind": "transaction",
+      "payload": {
+        "name": "Product photography",
+        "client": "Catalog",
+        "status": "Paid",
+        "amount": 1800,
+        "type": "Income",
+        "date": "2026-12-03"
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "baf19486-2ccb-4987-a884-df6354867a08",
+      "kind": "transaction",
+      "payload": {
+        "name": "Social campaign reels",
+        "client": "Layers",
+        "status": "Paid",
+        "amount": 3200,
+        "type": "Income",
+        "date": "2026-12-05"
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "3f56de60-cc33-46a7-9c76-2f685f87cd63",
+      "kind": "transaction",
+      "payload": {
+        "name": "Creative tools",
+        "client": "",
+        "status": "Paid",
+        "amount": 85,
+        "type": "Expense",
+        "date": "2026-12-04"
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "66374096-3001-4fff-8c4c-a2f77d483d72",
+      "kind": "transaction",
+      "payload": {
+        "name": "Podcast production",
+        "client": "Circooles",
+        "status": "Pending",
+        "amount": 650,
+        "type": "Income",
+        "date": "2026-12-06"
+      },
+      "created_at": "2026-12-06T15:10:16.295359+00:00"
+    },
+    {
+      "id": "b2241096-3001-4fff-8c4c-a2f77d483a11",
+      "kind": "transaction",
+      "payload": {
+        "name": "Holiday brand identity",
+        "client": "Acme Studio",
+        "status": "Paid",
+        "amount": 1950,
+        "type": "Income",
+        "date": "2026-11-25"
+      },
+      "created_at": "2026-11-25T12:00:00.000Z"
+    },
+    {
+      "id": "c3341096-3001-4fff-8c4c-a2f77d483b22",
+      "kind": "transaction",
+      "payload": {
+        "name": "Studio audio & LUT pack",
+        "client": "",
+        "status": "Paid",
+        "amount": 120,
+        "type": "Expense",
+        "date": "2026-11-18"
+      },
+      "created_at": "2026-11-18T12:00:00.000Z"
+    }
+  ]
+}
